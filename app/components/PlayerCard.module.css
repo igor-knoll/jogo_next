@@ -1,0 +1,50 @@
+/* components/PlayerCard.module.css */
+.card {
+    background-color: #2c2f33;
+    color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.currentTurn {
+    border: 3px solid #7289da;
+    box-shadow: 0 0 15px #7289da;
+}
+
+.healthBar {
+    background-color: #4a4d52;
+    width: 100%;
+    height: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 1rem 0;
+}
+
+/* Base style for the health bar */
+.health {
+    height: 100%;
+    transition: width 0.5s ease-in-out, background-color 0.5s ease-in-out;
+}
+
+/* Colors based on health percentage */
+.healthHigh {
+    background-color: #43b581; /* Verde */
+}
+
+.healthMedium {
+    background-color: #faa61a; /* Laranja */
+}
+
+.healthLow {
+    background-color: #f04747; /* Vermelho */
+}

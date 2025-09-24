@@ -1,0 +1,45 @@
+/* components/ActionButtons.module.css */
+.container {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.container button {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.container button:hover {
+    transform: translateY(-3px);
+}
+
+.attack {
+    background-color: #f04747;
+}
+
+.attack:hover {
+    background-color: #d83d3d;
+}
+
+.defend {
+    background-color: #faa61a;
+}
+
+.defend:hover {
+    background-color: #d18d17;
+}
+
+.heal {
+    background-color: #43b581;
+}
+
+.heal:hover {
+    background-color: #379b6d;
+}
